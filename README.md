@@ -1,45 +1,20 @@
-<!-- Intro -->
-<div align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=56D364&center=true&vCenter=true&width=670&lines=Hey+there%2C+world!+I'm+BlanketGhost.;This+GitHub+dev+log+is+where+I+share+my+creations.;Here+you'll+find+what+I'm+learning+on+my+journey." />
-      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=0a3069&center=true&vCenter=true&width=670&lines=Hey+there%2C+world!+I'm+BlanketGhost.;This+GitHub+dev+log+is+where+I+share+my+creations.;Here+you'll+find+what+I'm+learning+on+my+journey." />
-      <img alt="github contribution grid snake animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=0a3069&center=true&vCenter=true&width=670&lines=Hey+there%2C+world!+I'm+BlanketGhost.;This+GitHub+dev+log+is+where+I+share+my+creations.;Here+you'll+find+what+I'm+learning+on+my+journey." />
-    </picture>
-</div>
+### Hi, I'm Chanathip, a Unity game developer in Bangkok
 
-<!-- Info -->
-```yaml
-I'm a full-time game developer, always cooking up something fun in the digital realm.
-Wanna peek at my dev stats? Here ya go
+Six years of Unity across six games on Steam, mobile and desktop. Most of my recent work is real-time multiplayer (Photon Quantum, and Mirror on dedicated servers), plus build pipelines and editor tools. Studio code is under NDA, so what's public lives here.
 
----
-## Languages I Dig:
-- Unity: write almost every day
-- CSharp: my main language
-- Lua: still getting the hang of it
+**Portfolio:** https://chanathip-ch.netlify.app &nbsp;|&nbsp; **Email:** ninepenguin.live@gmail.com
 
----
-## My Go-To Gear:
-- Unity Engine: duh!
-- Rider: my trusty IDE
-- VS Code: for quick edits and chill vibes
-- GitHub: where my code lives
-- PlasticSCM: version control wizardry
+#### Public work
+- [**Fishing Assistant**](https://github.com/GhostUnderBlanket/FishingAssistant): Stardew Valley mod in C#, 1.1M downloads on [Nexus Mods](https://www.nexusmods.com/stardewvalley/mods/5815), maintained since 2020
+- [**Content Size Adjuster**](https://github.com/GhostUnderBlanket/content-size-adjuster): Unity UPM package that replaces ContentSizeFitter for nested layouts
+- [**Scoped PlayerPrefs**](https://github.com/GhostUnderBlanket/unity-tool): PlayerPrefs wrapper that keeps data separate per scope for multiplayer testing
+- [**Autoflow**](https://github.com/GhostUnderBlanket/autoflow): Windows desktop app for visual automation flows (Tauri, Rust, React)
 
----
+#### Tools
+Unity, C#, Photon Quantum, Mirror, Docker, Jenkins, Rider, VS Code, Git, Plastic SCM
 
-## When I'm Not Coding, You Can Find Me:
-- Gaming: obviously, I'm a dev after all!
-- Modding: because why play by the rules, right?
-- Anime: for when I need to escape reality
-- Manga: gotta know what happens next!
-
----
-## Wanna connect? Here's where to find me:
-- GitHub: [GhostUnderBlanket] (Come say hi!)
-- Nexus: [I3lanketGhost] (Check out my modding adventures!)
-- Discord: [i3lanketghost] (Let's chat about anything game dev!)
-```
+#### Off the clock
+Gaming, modding, anime and manga.
 
 <!-- Stats -->
 <div align="center">
